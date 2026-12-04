@@ -39,6 +39,11 @@ export const categorias: Record<
     nome: 'Gestão e Negócios',
     descricao: 'Custos, precificação, delivery e operação para quem empreende em gastronomia.',
   },
+  'eventos-e-espaco': {
+    slug: 'eventos-e-espaco',
+    nome: 'Eventos e Espaço',
+    descricao: 'Pizza party, workshop e catering para empresas e eventos na sede da Opportunità.',
+  },
   'pizza-e-delivery': {
     slug: 'pizza-e-delivery',
     nome: 'Pizza e Delivery',
