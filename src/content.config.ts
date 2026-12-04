@@ -70,12 +70,13 @@ const blog = defineCollection({
         'carreira-e-qualificacao',
         'gestao-gastronomia',
         'pizza-e-delivery',
+        'eventos-e-espaco',
       ]),
       capa: z.object({
         src: image(),
         alt: z.string(),
       }),
-      cta: z.enum(['inscricao', 'pedido', 'patrocinio']).default('inscricao'),
+      cta: z.enum(['inscricao', 'pedido', 'patrocinio', 'evento']).default('inscricao'),
       publicado: z.boolean().default(false),
     }),
 });

@@ -33,6 +33,7 @@ const meta = categorias[categoria];
   title={`${meta.nome} | Blog Opportunità`}
   description={meta.descricao}
   appendSiteName={false}
+  noindex={posts.length < 4}
   breadcrumbs={[
     { name: 'Home', path: '/' },
     { name: 'Blog', path: '/blog/' },
