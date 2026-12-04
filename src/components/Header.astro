@@ -25,14 +25,20 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
       <Logo variant="header" priority={logoIsLcp} />
     </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true" tabindex="-1" />
-    <label for="menu-toggle" class="menu-button" aria-label="Abrir menu de navegação">
+    <input
+      type="checkbox"
+      id="menu-toggle"
+      class="menu-toggle"
+      aria-label="Abrir menu de navegação"
+      aria-controls="menu-principal"
+    />
+    <label for="menu-toggle" class="menu-button" aria-hidden="true">
       <span class="menu-button__bar" aria-hidden="true"></span>
       <span class="menu-button__bar" aria-hidden="true"></span>
       <span class="menu-button__bar" aria-hidden="true"></span>
     </label>
 
-    <nav class="nav" aria-label="Principal">
+    <nav class="nav" id="menu-principal" aria-label="Principal">
       <a
         class="btn btn--primary btn--compact nav__inscricao"
         href={INSCRICAO_URL}
@@ -77,7 +83,7 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
   </div>
 </header>
 
-<div class="faixa">
+<aside class="faixa" aria-label="Missão da pizzaria social">
   <div class="container faixa__inner">
     <p>Sabor que transforma vidas. 100% do lucro financia o Instituto Recomeçar.</p>
     <a
@@ -90,9 +96,9 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
       Ver cardápio
     </a>
   </div>
-</div>
+</aside>
 
-<a class="voltar" href="#topo">Voltar ao topo</a>
+<nav aria-label="Voltar ao topo"><a class="voltar" href="#topo">Voltar ao topo</a></nav>
 
 <style>
   .header {
@@ -155,6 +161,11 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     background-color: currentColor;
     border-radius: 1px;
     transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .menu-toggle:focus-visible + .menu-button {
+    outline: 3px solid var(--amarelo);
+    outline-offset: 2px;
   }
 
   .menu-toggle:checked + .menu-button .menu-button__bar:nth-child(1) {
