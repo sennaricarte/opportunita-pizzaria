@@ -6,6 +6,7 @@ import Mascote from '../components/Mascote.astro';
 import Parceiros from '../components/Parceiros.astro';
 import StatsBand from '../components/StatsBand.astro';
 import { rasterFormats } from '../utils/image';
+import { getPostsPublicados } from '../utils/blog';
 import {
   AREAS_ENTREGA,
   HORARIO_FUNCIONAMENTO,
@@ -22,6 +23,7 @@ const whatsappUrl = WHATSAPP_PEDIDOS_URL;
 
 const pizzasDestaque = (await getCollection('pizzas')).filter((p) => p.data.destaque);
 const depoimentos = await getCollection('depoimentos');
+const postsBlog = (await getPostsPublicados()).slice(0, 3);
 const escolaDaPizza = await getEntry('projetos', 'escola-da-pizza');
 const turmasEscola = (await getCollection('turmas')).filter((turma) => turma.data.publicado === true);
 const formadosEscola = turmasEscola.reduce((total, turma) => total + turma.data.formados, 0);
@@ -259,6 +261,31 @@ const turmasTexto =
 
   <Parceiros compact headingId="parceiros-home" />
 
+  <!-- BLOG -->
+  {
+    postsBlog.length > 0 && (
+      <section class="blog-home" aria-labelledby="blog-home-titulo">
+        <div class="container">
+          <p class="faixa-rotulo">Do blog</p>
+          <h2 id="blog-home-titulo" class="section-title">Leia mais sobre a pizzaria social</h2>
+          <ul class="blog-home__lista" role="list">
+            {postsBlog.map((post) => (
+              <li>
+                <a class="blog-home__link" href={`/blog/${post.id}/`}>
+                  {post.data.titulo}
+                </a>
+                <p>{post.data.descricao}</p>
+              </li>
+            ))}
+          </ul>
+          <p class="blog-home__todos">
+            <a href="/blog/">Ver todos os artigos do blog</a>
+          </p>
+        </div>
+      </section>
+    )
+  }
+
   <!-- DEPOIMENTOS -->
   <section class="depoimentos" aria-labelledby="depoimentos-titulo">
     <div class="container">
@@ -352,6 +379,58 @@ const turmasTexto =
     gap: var(--space-3);
     align-items: center;
     text-align: center;
+  }
+
+  .blog-home {
+    padding-block: var(--space-8);
+  }
+
+  .blog-home__lista {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+
+  .blog-home__lista li {
+    padding: var(--space-4);
+    background-color: var(--branco);
+    border: 1px solid rgb(27 107 58 / 12%);
+    border-radius: var(--radius);
+  }
+
+  .blog-home__link {
+    font-weight: 600;
+    color: var(--verde-escuro);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .blog-home__link:hover,
+  .blog-home__link:focus-visible {
+    color: var(--verde);
+  }
+
+  .blog-home__lista p {
+    margin-top: var(--space-2);
+    font-size: var(--text-base);
+    line-height: 1.6;
+  }
+
+  .blog-home__todos {
+    margin-top: var(--space-5);
+  }
+
+  .blog-home__todos a {
+    font-weight: 600;
+    color: var(--verde);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (min-width: 64rem) {
+    .blog-home__lista {
+      grid-template-columns: repeat(3, 1fr);
+    }
   }
 
   .mais .section-title {

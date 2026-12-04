@@ -32,6 +32,12 @@ const servicos = [
 // pedido mínimo e prazo combinados por cotação. Não publicar valores, mínimos ou prazos fixos.
 const regioes = ['Poá', 'Alto Tietê', 'ABC Paulista', 'Cidade de São Paulo'] as const;
 
+const passos = [
+  'Envie a data, o número de participantes e o formato que você procura.',
+  'A equipe retorna com a cotação, combinando pedido e prazo conforme o evento.',
+  'Depois de fechado, a equipe sai da Vila Açoreana, em Poá, e leva a experiência até a sua empresa.',
+] as const;
+
 const faq = [
   {
     pergunta: 'Em quais regiões a Opportunità atende eventos corporativos?',
@@ -47,6 +53,11 @@ const faq = [
     pergunta: 'Posso contratar mais de um formato no mesmo evento?',
     resposta:
       'Podemos conversar sobre isso na cotação. Os formatos disponíveis são pizza party, workshop de pizza e catering.',
+  },
+  {
+    pergunta: 'Posso fazer o evento na sede da Opportunità?',
+    resposta:
+      'Sim, para grupos de até 50 pessoas. O Espaço Opportunità, na Vila Açoreana, recebe encontros corporativos e confraternizações. Consulte a disponibilidade.',
   },
   {
     pergunta: 'O que o evento financia?',
@@ -150,6 +161,37 @@ const faq = [
     </div>
   </section>
 
+  <section class="como" aria-labelledby="como-evento-titulo">
+    <div class="container">
+      <h2 id="como-evento-titulo" class="section-title">Como funciona a contratação</h2>
+      <ol class="como__passos">
+        {passos.map((passo) => <li>{passo}</li>)}
+      </ol>
+      <p class="como__texto">
+        Prefere receber o time na nossa casa? Conheça o
+        <a href="/espaco/">espaço para eventos em Poá</a>, com capacidade para até 50 pessoas.
+        Para outros momentos, o <a href="/cardapio/">cardápio de pizzas</a> e o
+        <a href="/delivery-pizza-poa/">delivery de pizza em Poá</a> atendem o dia a dia da equipe.
+      </p>
+    </div>
+  </section>
+
+  <section class="escola-link" aria-labelledby="escola-link-titulo">
+    <div class="container">
+      <h2 id="escola-link-titulo" class="section-title">Quem faz o seu evento acontecer</h2>
+      <p class="como__texto">
+        A equipe é formada pela <a href="/escola-da-pizza/">Escola da Pizza</a>, curso de
+        pizzaiolo gratuito mantido na cozinha da Opportunità. O lucro dos eventos financia o
+        <a href="/instituto-recomecar/">Instituto Recomeçar</a>. Empresas que querem ir além
+        de um evento também podem <a href="/seja-patrocinador/">apoiar a Escola como patrocinadoras</a>.
+      </p>
+      <p class="como__texto">
+        Quer entender a história por trás do projeto? Leia
+        <a href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">por que a Opportunità é uma pizzaria social</a>.
+      </p>
+    </div>
+  </section>
+
   <section class="faq" aria-labelledby="faq-titulo">
     <div class="container faq__inner">
       <h2 id="faq-titulo" class="section-title">Perguntas frequentes</h2>
@@ -189,6 +231,40 @@ const faq = [
 <style>
   .regioes {
     padding-block: var(--space-8);
+  }
+
+  .como,
+  .escola-link {
+    padding-block: var(--space-8);
+  }
+
+  .escola-link {
+    background-color: var(--branco);
+    border-block: 1px solid rgb(27 107 58 / 10%);
+  }
+
+  .como__passos {
+    margin-top: var(--space-4);
+    max-width: 62ch;
+    padding-left: 1.25rem;
+    list-style: decimal;
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .como__texto {
+    margin-top: var(--space-4);
+    max-width: 62ch;
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .como a,
+  .escola-link a {
+    color: var(--verde);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   .regioes__lista {

@@ -1,5 +1,6 @@
 ---
 titulo: "Pizzaria social em Poá: por que a Opportunità existe (e para onde vai o lucro)"
+tituloSeo: "Pizzaria social em Poá: para onde vai o lucro | Opportunità"
 descricao: "Pizzaria social em Poá: o que é a Opportunità, para onde vai o lucro e como cada pedido financia o Instituto Recomeçar."
 dataPublicacao: 2026-09-25
 categoria: impacto-social
@@ -58,11 +59,11 @@ O cardápio mistura clássicos e especialidades. Entre as pizzas em destaque hoj
 
 Há também opções tradicionais, especiais e doces no cardápio completo — Marguerita, Portuguesa, Quatro Queijos, Pepperoni, Romeu e Julieta, Nutella com Morango e outras, conforme a disponibilidade do dia.
 
-Os preços atualizados estão no [cardápio online](https://menu.brendi.com.br/opportunita-pizzaria-social-vila-acoreana).
+Veja todos os sabores no [cardápio de pizzas](/cardapio/). Os preços atualizados estão no [cardápio online](https://menu.brendi.com.br/opportunita-pizzaria-social-vila-acoreana).
 
 ## Como pedir
 
-Pedir é simples. Você pode:
+Pedir é simples. Confira as [cidades atendidas e os horários do delivery de pizza em Poá](/delivery-pizza-poa/). Você pode:
 
 - Falar no [WhatsApp de pedidos](https://wa.me/5511962448909) e combinar o delivery.
 - Abrir o [cardápio online](https://menu.brendi.com.br/opportunita-pizzaria-social-vila-acoreana) e escolher as pizzas com calma.
@@ -71,6 +72,6 @@ Seja pelo WhatsApp ou pelo cardápio, o pedido chega à Vila Açoreana e aliment
 
 ## Cada pizza é uma oportunidade
 
-Escolher a Opportunità é escolher uma pizzaria social em Poá que não esconde o destino do lucro. É apoiar a Escola da Pizza, a reintegração de egressos e um ponto de encontro do bairro — sem abrir mão do sabor artesanal.
+Escolher a Opportunità é escolher uma pizzaria social em Poá que não esconde o destino do lucro. É apoiar a [Escola da Pizza](/escola-da-pizza/), a reintegração de egressos e um ponto de encontro do bairro — sem abrir mão do sabor artesanal.
 
 Na próxima fome de pizza, lembre: na caixa verde vai mais do que massa e queijo. Vai uma oportunidade criada. Peça a sua e faça parte desse ciclo.

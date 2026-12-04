@@ -1,5 +1,6 @@
 ---
 titulo: "Reintegração de egressos pelo trabalho: como a Opportunità e o Instituto Recomeçar abrem caminhos"
+tituloSeo: "Reintegração de egressos pelo trabalho | Opportunità"
 descricao: "Reintegração de egressos pelo trabalho: como a Opportunità e o Instituto Recomeçar abrem caminhos com formação e oportunidade."
 dataPublicacao: 2026-09-26
 categoria: impacto-social
@@ -77,3 +78,5 @@ Empresas que desejam contratar formandos podem falar com o Instituto pelo [Whats
 A reintegração de egressos não se resolve com discurso. Resolve-se com ofício, renda, acompanhamento e portas abertas. A Opportunità e o Instituto Recomeçar mostram que, quando há oportunidade no mercado de trabalho, a ressocialização deixa de ser promessa e vira caminho.
 
 Se a sua empresa pode contratar, patrocinar ou apoiar, esse é o momento de entrar no ciclo — e de ajudar alguém a recomeçar de verdade.
+
+Quer apoiar? Conheça as formas de [patrocinar a Escola da Pizza](/seja-patrocinador/), contrate [eventos corporativos com pizza](/eventos-corporativos/) ou peça pelo [delivery de pizza em Poá](/delivery-pizza-poa/).
