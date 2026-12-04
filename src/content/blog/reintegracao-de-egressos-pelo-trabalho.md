@@ -71,7 +71,7 @@ Empresas e instituições têm dois caminhos claros para participar:
 
 Parcerias institucionais também amplificam o impacto do Recomeçar, com visibilidade, prestação de contas e presença junto aos projetos. Se a sua empresa quer apoiar com propósito, conheça os formatos em [Seja um patrocinador](/seja-patrocinador/).
 
-Empresas que desejam contratar formandos podem falar com o Instituto pelo [WhatsApp](https://wa.me/5511953054694?text=Ol%C3%A1!%20Sou%20empresa%20e%20gostaria%20de%20contratar%20formandos%20da%20Escola%20da%20Pizza.) ou pela página de [Contato](/contato/).
+Empresas que desejam contratar formandos podem falar com o Instituto pelo [WhatsApp](https://wa.me/551128918387?text=Ol%C3%A1!%20Sou%20empresa%20e%20gostaria%20de%20contratar%20formandos%20da%20Escola%20da%20Pizza.) ou pela página de [Contato](/contato/).
 
 ## Recomeçar é possível
 
