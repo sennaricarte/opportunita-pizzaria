@@ -55,13 +55,13 @@ const faq = [
     <div class="container">
       <h2 id="funciona-titulo" class="section-title">Como funcionam as turmas</h2>
       <p class="bloco__texto">
-        A <a href="/escola-da-pizza/">Escola da Pizza</a> realiza em média uma turma por mês. Como
+        A Escola da Pizza realiza em média uma turma por mês. Como
         não existe calendário fixo, a divulgação das datas é feita para quem já se inscreveu pelo
         formulário online.
       </p>
       <p class="bloco__texto">
         A Escola já formou mais de 70 pessoas. Cada turma dura uma semana, com aulas teóricas e prática intensiva na cozinha da
-        <a href="/sobre/">Opportunità</a>, a pizzaria social da Vila Açoreana. Quem conclui recebe
+        Opportunità, a pizzaria social da Vila Açoreana. Quem conclui recebe
         certificação de capacitação profissional em panificação e pizzaria.
       </p>
     </div>
@@ -78,8 +78,12 @@ const faq = [
       <p class="bloco__texto">
         O processo seletivo é feito por inscrição e entrevista. A equipe busca comprometimento,
         disponibilidade e vontade de recomeçar. O
-        <a href="/instituto-recomecar/">Instituto Recomeçar</a> acompanha a formação.
+        Instituto Recomeçar acompanha a formação.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/escola-da-pizza/">Sobre a Escola da Pizza</a>
+        <a class="btn btn--outline" href="/instituto-recomecar/">Instituto Recomeçar</a>
+      </div>
     </div>
   </section>
 
@@ -93,9 +97,13 @@ const faq = [
       </ol>
       <p class="bloco__texto">
         Quer saber o que se aprende? Leia
-        <a href="/blog/como-funciona-a-escola-da-pizza/">como funciona a Escola da Pizza</a> e
-        <a href="/blog/como-virar-pizzaiolo/">como virar pizzaiolo</a>.
+        como funciona a Escola da Pizza e
+        como virar pizzaiolo.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/blog/como-funciona-a-escola-da-pizza/">Como funciona a Escola</a>
+        <a class="btn btn--outline" href="/blog/como-virar-pizzaiolo/">Como virar pizzaiolo</a>
+      </div>
     </div>
   </section>
 
@@ -106,9 +114,13 @@ const faq = [
         O Instituto Recomeçar acompanha o desenvolvimento dos formandos. A Escola mantém parcerias
         com empresas interessadas em contratar e apoia quem deseja empreender no setor de
         alimentação. Se a sua empresa quer contratar, veja como
-        <a href="/escola-da-pizza/contratar-formandos/">contratar formandos da Escola da Pizza</a>.
-        Quer apoiar as próximas turmas? Conheça o <a href="/seja-patrocinador/">patrocínio</a>.
+        contratar formandos da Escola da Pizza.
+        Quer apoiar as próximas turmas? Conheça o patrocínio.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/escola-da-pizza/contratar-formandos/">Contratar formandos</a>
+        <a class="btn btn--outline" href="/seja-patrocinador/">Seja patrocinador</a>
+      </div>
     </div>
   </section>
 
@@ -146,6 +158,17 @@ const faq = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .bloco {
     padding-block: var(--space-8);
   }
