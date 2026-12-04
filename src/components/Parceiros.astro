@@ -120,8 +120,9 @@ const parceiros = dados.map((item) => ({
   .parceiros__grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-4);
+    gap: var(--space-3);
     margin-top: var(--space-6);
+    max-width: 56rem;
   }
 
   .parceiros__card {
@@ -131,8 +132,8 @@ const parceiros = dados.map((item) => ({
     justify-content: center;
     gap: var(--space-3);
     height: 100%;
-    min-height: 7.5rem;
-    padding: var(--space-4);
+    min-height: 5.5rem;
+    padding: var(--space-3) var(--space-4);
     background-color: var(--branco);
     border-radius: var(--radius);
     border: 1px solid rgb(27 107 58 / 12%);
@@ -141,8 +142,8 @@ const parceiros = dados.map((item) => ({
   .parceiros__logo {
     width: auto;
     height: auto;
-    max-width: 100%;
-    max-height: 5rem;
+    max-width: 70%;
+    max-height: 3rem;
     object-fit: contain;
   }
 
@@ -154,7 +155,7 @@ const parceiros = dados.map((item) => ({
 
   @media (min-width: 64rem) {
     .parceiros__logo {
-      max-height: 5.75rem;
+      max-height: 3.5rem;
     }
   }
 </style>
