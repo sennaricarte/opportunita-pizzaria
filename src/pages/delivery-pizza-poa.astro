@@ -8,14 +8,14 @@ import {
   WHATSAPP_PEDIDOS_URL,
 } from '../config/site';
 
-// Sem tempo de entrega, taxa ou pedido mínimo: publicar só com confirmação do cliente.
+// Confirmado pelo cliente (04/12/2026): todos os bairros das 4 cidades, pedido mínimo R$ 25, prazo de 20 a 60 min conforme o bairro. Taxa não informada: não publicar valor.
 const pizzasDestaque = (await getCollection('pizzas')).filter((p) => p.data.destaque);
 
 const faq = [
   {
     pergunta: 'Quais cidades a Opportunità atende com delivery?',
     resposta:
-      'Poá, Suzano, Itaquaquecetuba, Ferraz de Vasconcelos e Cidade Kemel, que fica em Poá.',
+      'Todos os bairros de Poá, Suzano, Ferraz de Vasconcelos e Itaquaquecetuba, incluindo a Cidade Kemel, que fica em Poá.',
   },
   {
     pergunta: 'Em que dias e horários posso pedir?',
@@ -28,9 +28,14 @@ const faq = [
       'Pelo WhatsApp (11) 96244-8909, pelo cardápio digital na Brendi ou pelo telefone (11) 4634-1149.',
   },
   {
-    pergunta: 'Qual é a taxa de entrega e o prazo?',
+    pergunta: 'Qual é o prazo de entrega?',
     resposta:
-      'Taxa e prazo dependem do endereço. Informe a sua localização ao pedir e a equipe confirma as condições.',
+      'Entre 20 e 60 minutos, dependendo do bairro.',
+  },
+  {
+    pergunta: 'Qual é o pedido mínimo e a taxa de entrega?',
+    resposta:
+      'O pedido mínimo é de R$ 25. A taxa depende do endereço: informe a sua localização ao pedir e a equipe confirma.',
   },
   {
     pergunta: 'Para onde vai o lucro da pizza?',
@@ -43,7 +48,7 @@ const faq = [
 <Base
   title="Delivery de Pizza em Poá, Suzano e Região | Opportunità"
   appendSiteName={false}
-  description="Delivery de pizza artesanal da Opportunità em Poá, Suzano, Itaquaquecetuba, Ferraz de Vasconcelos e Cidade Kemel. Veja horário e como pedir."
+  description="Delivery de pizza artesanal em todos os bairros de Poá, Suzano, Ferraz e Itaquaquecetuba. Entrega em 20 a 60 minutos, pedido mínimo R$ 25."
   breadcrumbs={[
     { name: 'Home', path: '/' },
     { name: 'Delivery de pizza em Poá', path: '/delivery-pizza-poa/' },

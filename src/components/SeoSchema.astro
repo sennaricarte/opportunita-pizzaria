@@ -61,6 +61,8 @@ const restaurantSchema = {
   menu: `${siteUrl}/cardapio/`,
   hasMenu: `${siteUrl}/cardapio/`,
   hasMap: mapsUrl,
+  // Coordenadas confirmadas pelo cliente no Google Maps (04/12/2026).
+  geo: { '@type': 'GeoCoordinates', latitude: -23.514337, longitude: -46.341562 },
   // Áreas de entrega confirmadas pelo cliente (19/10/2026).
   areaServed: [
     { '@type': 'City', name: 'Poá' },
@@ -103,7 +105,7 @@ const restaurantSchema = {
     name: 'Instituto Recomeçar',
     url: 'https://recomecar360.org/',
   },
-  sameAs: [instagramUrl, facebookUrl, tiktokUrl],
+  sameAs: [instagramUrl, facebookUrl, tiktokUrl, 'https://share.google/kUPvRyLn1D6xST0qY'],
   priceRange: '$$',
   description:
     'Pizzaria social em Poá-SP. Delivery de pizza artesanal com propósito — 100% do lucro financia o Instituto Recomeçar.',
