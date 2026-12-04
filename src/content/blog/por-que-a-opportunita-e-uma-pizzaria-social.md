@@ -65,7 +65,7 @@ Veja todos os sabores no [cardápio de pizzas](/cardapio/). Os preços atualizad
 
 Pedir é simples. Confira as [cidades atendidas e os horários do delivery de pizza em Poá](/delivery-pizza-poa/). Você pode:
 
-- Falar no [WhatsApp de pedidos](https://wa.me/5511962448909) e combinar o delivery.
+- Falar no [WhatsApp de pedidos](https://wa.me/551146341149) e combinar o delivery.
 - Abrir o [cardápio online](https://menu.brendi.com.br/opportunita-pizzaria-social-vila-acoreana) e escolher as pizzas com calma.
 
 Seja pelo WhatsApp ou pelo cardápio, o pedido chega à Vila Açoreana e alimenta o mesmo ciclo: trabalho na região, formação na Escola e financiamento integral da causa do Instituto Recomeçar.
