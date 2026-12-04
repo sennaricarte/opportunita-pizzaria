@@ -299,7 +299,7 @@ const turmasTexto =
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Peça sua pizza pelo WhatsApp (abre em nova aba)"
+              aria-label="Peça sua pizza, WhatsApp (11) 96244-8909 (abre em nova aba)"
             >
               <span class="cta-final__canal-rotulo">Peça sua pizza</span>
               <span class="cta-final__canal-detalhe">WhatsApp (11) 96244-8909</span>
@@ -311,7 +311,7 @@ const turmasTexto =
               href={CARDAPIO_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Cardápio digital com preços (abre em nova aba)"
+              aria-label="Cardápio digital, preços e pedido online (abre em nova aba)"
             >
               <span class="cta-final__canal-rotulo">Cardápio digital</span>
               <span class="cta-final__canal-detalhe">Preços e pedido online</span>
@@ -625,8 +625,14 @@ const turmasTexto =
 
   .escola__foto :global(.mascote-wrap) {
     position: absolute;
-    left: -2.5rem;
+    left: -0.25rem;
     bottom: -1.5rem;
+  }
+
+  @media (min-width: 40rem) {
+    .escola__foto :global(.mascote-wrap) {
+      left: -2.5rem;
+    }
   }
 
   .escola__inner {
