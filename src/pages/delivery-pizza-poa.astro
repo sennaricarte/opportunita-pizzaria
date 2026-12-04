@@ -161,16 +161,24 @@ const faq = [
     <div class="container">
       <h2 id="proposito-titulo" class="section-title">Pizza com propósito em Poá</h2>
       <p class="bloco__texto">
-        A Opportunità é uma <a href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">pizzaria social</a>.
+        A Opportunità é uma pizzaria social.
         Cada pedido gera trabalho para a equipe e todo o lucro vai para o
-        <a href="/instituto-recomecar/">Instituto Recomeçar</a>. Na mesma cozinha funciona a
-        <a href="/escola-da-pizza/">Escola da Pizza</a>, um curso de pizzaiolo gratuito para a
+        Instituto Recomeçar. Na mesma cozinha funciona a
+        Escola da Pizza, um curso de pizzaiolo gratuito para a
         região.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">Por que somos uma pizzaria social</a>
+        <a class="btn btn--outline" href="/instituto-recomecar/">Instituto Recomeçar</a>
+        <a class="btn btn--outline" href="/escola-da-pizza/">Escola da Pizza</a>
+      </div>
       <p class="bloco__texto">
-        Vai fazer uma confraternização? Veja o <a href="/espaco/">espaço para eventos em Poá</a>
-        ou os <a href="/eventos-corporativos/">eventos corporativos com pizza</a>.
+        Vai fazer uma confraternização ou uma festa? Conheça as opções de eventos na sede, em Poá.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/espaco/">Espaço para eventos</a>
+        <a class="btn btn--outline" href="/eventos-corporativos/">Eventos corporativos</a>
+      </div>
     </div>
   </section>
 
@@ -273,6 +281,10 @@ const faq = [
     flex-wrap: wrap;
     gap: var(--space-3);
     margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
   }
 
   .bloco a:not(.btn) {

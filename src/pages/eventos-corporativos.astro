@@ -168,15 +168,17 @@ const faq = [
         {passos.map((passo) => <li>{passo}</li>)}
       </ol>
       <p class="como__texto">
-        Prefere receber o time na nossa casa? Conheça o
-        <a href="/espaco/">espaço para eventos em Poá</a>, com capacidade para até 50 pessoas.
-        Para outros momentos, o <a href="/cardapio/">cardápio de pizzas</a> e o
-        <a href="/delivery-pizza-poa/">delivery de pizza em Poá</a> atendem o dia a dia da equipe.
+        Prefere receber o time na nossa casa? O espaço para eventos em Poá tem capacidade para
+        até 50 pessoas. Para outros momentos, o cardápio de pizzas e o delivery atendem o dia a
+        dia da equipe.
       </p>
-      <p class="como__texto">
-        Leia também: <a href="/blog/confraternizacao-de-empresa-com-pizza-em-poa/">confraternização de empresa com pizza em Poá</a>
-        e <a href="/blog/workshop-de-pizza-para-team-building/">workshop de pizza para team building</a>.
-      </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/espaco/">Espaço para eventos</a>
+        <a class="btn btn--outline" href="/cardapio/">Cardápio de pizzas</a>
+        <a class="btn btn--outline" href="/delivery-pizza-poa/">Delivery em Poá</a>
+        <a class="btn btn--outline" href="/blog/confraternizacao-de-empresa-com-pizza-em-poa/">Guia de confraternização</a>
+        <a class="btn btn--outline" href="/blog/workshop-de-pizza-para-team-building/">Workshop de team building</a>
+      </div>
     </div>
   </section>
 
@@ -184,15 +186,17 @@ const faq = [
     <div class="container">
       <h2 id="escola-link-titulo" class="section-title">Quem faz o seu evento acontecer</h2>
       <p class="como__texto">
-        A equipe é formada pela <a href="/escola-da-pizza/">Escola da Pizza</a>, curso de
+        A equipe é formada pela Escola da Pizza, curso de
         pizzaiolo gratuito mantido na cozinha da Opportunità. O lucro dos eventos financia o
-        <a href="/instituto-recomecar/">Instituto Recomeçar</a>. Empresas que querem ir além
-        de um evento também podem <a href="/seja-patrocinador/">apoiar a Escola como patrocinadoras</a>.
+        Instituto Recomeçar. Empresas que querem ir além
+        de um evento também podem apoiar a Escola como patrocinadoras.
       </p>
-      <p class="como__texto">
-        Quer entender a história por trás do projeto? Leia
-        <a href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">por que a Opportunità é uma pizzaria social</a>.
-      </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/escola-da-pizza/">Escola da Pizza</a>
+        <a class="btn btn--outline" href="/instituto-recomecar/">Instituto Recomeçar</a>
+        <a class="btn btn--outline" href="/seja-patrocinador/">Seja patrocinador</a>
+        <a class="btn btn--outline" href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">Por que somos uma pizzaria social</a>
+      </div>
     </div>
   </section>
 
@@ -233,6 +237,17 @@ const faq = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .regioes {
     padding-block: var(--space-8);
   }
