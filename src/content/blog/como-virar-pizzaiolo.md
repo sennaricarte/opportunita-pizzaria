@@ -2,13 +2,13 @@
 titulo: "Como virar pizzaiolo: o que aprender e por onde começar"
 tituloSeo: "Como virar pizzaiolo: o que aprender | Opportunità"
 descricao: "Como virar pizzaiolo: o que aprender, como começar sem experiência e o que observar em um curso. Veja o caminho e como a Escola da Pizza ajuda."
-dataPublicacao: 2026-10-19
+dataPublicacao: 2026-12-04
 categoria: carreira-e-qualificacao
 capa:
   src: ../../assets/images/escola/abertura-massa.jpg
   alt: Homem abre a massa de pizza com as mãos na cozinha da Opportunità
 cta: inscricao
-publicado: false
+publicado: true
 ---
 
 Quer saber **como virar pizzaiolo**? O caminho é mais acessível do que parece. O mercado costuma valorizar a prática mais do que o diploma. O que existe é um ofício com técnica, rotina e muito treino.
@@ -78,9 +78,9 @@ A Escola da Pizza é uma formação **gratuita** em panificação e pizzaria, em
 
 O curso dura **uma semana**, com aulas teóricas e prática intensiva na cozinha da Opportunità. Quem conclui recebe **certificação de capacitação profissional em panificação e pizzaria**.
 
-Depois da formação, o Instituto Recomeçar acompanha o desenvolvimento dos formandos. A Escola mantém parcerias com empresas interessadas em contratar e apoia quem deseja empreender no setor de alimentação.
+Depois da formação, o Instituto Recomeçar acompanha o desenvolvimento dos formandos. A Escola mantém parcerias com empresas interessadas em [contratar formandos](/escola-da-pizza/contratar-formandos/) e apoia quem deseja empreender no setor de alimentação.
 
-A inscrição é feita pelo formulário online, seguida de entrevista. Veja os detalhes de cada turma na página da [Escola da Pizza](/escola-da-pizza/). Para entender o programa por dentro, leia [como funciona a Escola da Pizza](/blog/como-funciona-a-escola-da-pizza/).
+A inscrição é feita pelo formulário online, seguida de entrevista. Veja os detalhes na página da [Escola da Pizza](/escola-da-pizza/) e como funcionam as [turmas](/escola-da-pizza/turmas/). Para entender o programa por dentro, leia [como funciona a Escola da Pizza](/blog/como-funciona-a-escola-da-pizza/).
 
 ## Dúvidas comuns
 
