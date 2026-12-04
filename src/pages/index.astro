@@ -9,12 +9,14 @@ import { rasterFormats } from '../utils/image';
 import {
   AREAS_ENTREGA,
   HORARIO_FUNCIONAMENTO,
+  CARDAPIO_URL,
   INSCRICAO_URL,
   WHATSAPP_PEDIDOS_URL,
 } from '../config/site';
 
 import heroImage from '../assets/images/hero-opportunita.jpg';
 import fachadaImage from '../assets/images/fachada-opportunita-poa.jpg';
+import escolaFoto from '../assets/images/escola/massa-aluna.jpg';
 
 const whatsappUrl = WHATSAPP_PEDIDOS_URL;
 
@@ -194,6 +196,7 @@ const turmasTexto =
       <section class="escola" aria-labelledby="escola-titulo">
         <div class="container escola__inner">
           <div class="escola__copy">
+            <p class="faixa-rotulo">Formação gratuita</p>
             <h2 id="escola-titulo" class="section-title">{escolaDaPizza.data.titulo}</h2>
             <p class="escola__texto">{escolaDaPizza.data.resumo}</p>
             {
@@ -211,16 +214,31 @@ const turmasTexto =
                 href={INSCRICAO_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Inscreva-se no curso de pizzaiolo gratuito (abre em nova aba)"
+                aria-label="Inscreva-se no curso gratuito (abre em nova aba)"
               >
                 Inscreva-se no curso gratuito
               </a>
-              <a class="btn btn--outline-dark" href="/escola-da-pizza/">
+              <a class="btn btn--outline-light" href="/escola-da-pizza/">
                 Conheça a Escola da Pizza
               </a>
             </div>
           </div>
-          <Mascote variant="chef" size="md" class="escola__mascote" />
+          <figure class="escola__foto">
+            <Image
+              src={escolaFoto}
+              alt="Aluna da Escola da Pizza trabalha a massa na cozinha da Opportunità"
+              width={768}
+              height={1024}
+              widths={[400, 640, 768]}
+              sizes="(min-width: 64rem) 380px, (min-width: 40rem) 40vw, 90vw"
+              formats={rasterFormats(escolaFoto)}
+              quality="mid"
+              loading="lazy"
+              decoding="async"
+              class="media-cover"
+            />
+            <Mascote variant="chef" size="sm" class="escola__mascote" />
+          </figure>
         </div>
       </section>
     )
@@ -228,7 +246,8 @@ const turmasTexto =
 
   <!-- ESPAÇO E EVENTOS -->
   <section class="mais" aria-labelledby="mais-titulo">
-    <div class="container">
+    <div class="container mais__inner">
+      <p class="faixa-rotulo">Espaço e eventos</p>
       <h2 id="mais-titulo" class="section-title">Eventos na Opportunità</h2>
       <p class="mais__texto">
         <a href="/espaco/">Alugue o Espaço Opportunità para eventos de até 50 pessoas</a> ou
@@ -246,7 +265,7 @@ const turmasTexto =
       <h2 id="depoimentos-titulo" class="section-title">Depoimentos</h2>
       <p class="depoimentos__hint">Deslize para ver mais</p>
 
-      <ul class="depoimentos__track" role="list">
+      <ul class="depoimentos__track" role="list" tabindex="0" aria-label="Depoimentos">
         {
           depoimentos.map((item) => (
             <li class="depoimentos__card">
@@ -264,45 +283,99 @@ const turmasTexto =
     </div>
   </section>
 
-  <!-- CTA FINAL -->
+  <!-- PEÇA AGORA -->
   <section class="cta-final" aria-labelledby="cta-final-titulo">
-    <div class="container cta-final__inner cta-with-mascote">
-      <Mascote variant="moto" size="lg" class="cta-final__mascote" />
+    <div class="container cta-final__inner">
+      <Mascote variant="moto" size="md" class="cta-final__mascote" />
       <div class="cta-final__copy">
+        <p class="faixa-rotulo faixa-rotulo--claro">Peça agora</p>
         <h2 id="cta-final-titulo" class="cta-final__title">
           Quem compra uma pizza da Opportunità, constrói pontes.
         </h2>
-        <a
-          class="btn btn--light"
-          href={whatsappUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Peça sua pizza pelo WhatsApp (abre em nova aba)"
-        >
-          Peça sua pizza
-        </a>
+        <ul class="cta-final__canais" role="list">
+          <li>
+            <a
+              class="cta-final__canal cta-final__canal--principal"
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Peça sua pizza, WhatsApp (11) 96244-8909 (abre em nova aba)"
+            >
+              <span class="cta-final__canal-rotulo">Peça sua pizza</span>
+              <span class="cta-final__canal-detalhe">WhatsApp (11) 96244-8909</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="cta-final__canal"
+              href={CARDAPIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Cardápio digital, preços e pedido online (abre em nova aba)"
+            >
+              <span class="cta-final__canal-rotulo">Cardápio digital</span>
+              <span class="cta-final__canal-detalhe">Preços e pedido online</span>
+            </a>
+          </li>
+          <li>
+            <a class="cta-final__canal" href="tel:+551146341149">
+              <span class="cta-final__canal-rotulo">Ligue</span>
+              <span class="cta-final__canal-detalhe">(11) 4634-1149</span>
+            </a>
+          </li>
+        </ul>
+        <p class="cta-final__info">
+          Av. Vital Brasil, 478, Vila Açoreana, Poá. {HORARIO_FUNCIONAMENTO.map(({ dias, horas }) => `${dias}: ${horas}`).join(' · ')}.
+        </p>
       </div>
     </div>
   </section>
 </Base>
 
 <style>
+  .faixa-rotulo {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
   .mais {
-    padding-block: var(--space-8) 0;
+    padding-block: var(--space-8);
+    background-color: var(--amarelo);
+    color: var(--preto);
+  }
+
+  .mais__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    align-items: center;
+    text-align: center;
+  }
+
+  .mais .section-title {
+    color: var(--preto);
+    font-size: var(--text-3xl);
   }
 
   .mais__texto {
-    margin-top: var(--space-4);
     max-width: 62ch;
-    font-size: var(--text-base);
+    font-size: var(--text-lg);
     line-height: 1.7;
   }
 
   .mais__texto a {
-    color: var(--verde);
+    color: var(--preto);
     font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 3px;
+  }
+
+  .mais__texto a:hover,
+  .mais__texto a:focus-visible {
+    color: var(--verde-escuro);
+    outline: none;
   }
 
   .horario {
@@ -524,8 +597,42 @@ const turmasTexto =
   /* Escola da Pizza */
   .escola {
     padding-block: var(--space-8);
-    background-color: var(--branco);
-    border-block: 1px solid rgb(27 107 58 / 10%);
+    background-color: var(--preto);
+    color: var(--branco);
+  }
+
+  .escola .faixa-rotulo {
+    color: var(--amarelo);
+  }
+
+  .escola .section-title {
+    color: var(--branco);
+    font-size: var(--text-3xl);
+  }
+
+  .escola__foto {
+    position: relative;
+    flex-shrink: 0;
+    width: min(100%, 22rem);
+    margin: 0;
+  }
+
+  .escola__foto .media-cover {
+    aspect-ratio: 3 / 4;
+    height: auto;
+    border-radius: var(--radius);
+  }
+
+  .escola__foto :global(.mascote-wrap) {
+    position: absolute;
+    left: -0.25rem;
+    bottom: -1.5rem;
+  }
+
+  @media (min-width: 40rem) {
+    .escola__foto :global(.mascote-wrap) {
+      left: -2.5rem;
+    }
   }
 
   .escola__inner {
@@ -554,14 +661,14 @@ const turmasTexto =
   }
 
   .escola__resultado a {
-    color: var(--verde);
+    color: var(--amarelo);
     text-decoration: underline;
     text-underline-offset: 0.12em;
   }
 
   .escola__resultado a:hover,
   .escola__resultado a:focus-visible {
-    color: var(--verde-escuro);
+    color: var(--branco);
   }
 
   .escola__actions {
@@ -578,8 +685,12 @@ const turmasTexto =
   .depoimentos__hint {
     margin-top: var(--space-2);
     font-size: var(--text-sm);
-    color: var(--preto);
-    opacity: 0.6;
+    color: #4a4a4a;
+  }
+
+  .depoimentos__track:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 4px;
   }
 
   .depoimentos__track {
@@ -638,28 +749,88 @@ const turmasTexto =
     opacity: 0.7;
   }
 
-  /* CTA final */
+  /* Peça agora */
   .cta-final {
     padding-block: var(--space-8);
-    background-color: var(--vermelho);
+    background-color: var(--preto);
+    border-top: 3px solid var(--verde);
     color: var(--branco);
   }
 
   .cta-final__inner {
+    display: grid;
     gap: var(--space-6);
+    justify-items: center;
+    text-align: center;
   }
 
   .cta-final__copy {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-6);
+    gap: var(--space-5);
+    width: 100%;
+  }
+
+  .faixa-rotulo--claro {
+    color: var(--amarelo);
   }
 
   .cta-final__title {
-    font-size: var(--text-2xl);
+    font-size: var(--text-3xl);
     font-weight: 600;
-    max-width: 28ch;
+    max-width: 24ch;
+    line-height: 1.15;
+  }
+
+  .cta-final__canais {
+    display: grid;
+    gap: var(--space-3);
+    width: 100%;
+  }
+
+  .cta-final__canal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    align-items: center;
+    padding: var(--space-4) var(--space-5);
+    color: var(--branco);
+    text-decoration: none;
+    border: 2px solid var(--branco);
+    border-radius: var(--radius);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .cta-final__canal--principal {
+    background-color: var(--vermelho);
+    border-color: var(--vermelho);
+  }
+
+  .cta-final__canal-rotulo {
+    font-size: var(--text-lg);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .cta-final__canal-detalhe {
+    font-size: var(--text-sm);
+  }
+
+  .cta-final__canal:hover,
+  .cta-final__canal:focus-visible {
+    color: var(--preto);
+    background-color: var(--amarelo);
+    border-color: var(--amarelo);
+    outline: none;
+  }
+
+  .cta-final__info {
+    max-width: 60ch;
+    font-size: var(--text-sm);
+    line-height: 1.7;
+    color: rgb(255 255 255 / 85%);
   }
 
   /* Tablet+ */
@@ -674,8 +845,8 @@ const turmasTexto =
       align-self: auto;
     }
 
-    .cta-final__copy {
-      align-items: flex-start;
+    .cta-final__canais {
+      grid-template-columns: repeat(3, 1fr);
     }
 
     .destaques__header {
@@ -700,6 +871,17 @@ const turmasTexto =
   }
 
   @media (min-width: 64rem) {
+    .cta-final__inner {
+      grid-template-columns: auto 1fr;
+      gap: var(--space-8);
+      justify-items: start;
+      text-align: left;
+    }
+
+    .cta-final__copy {
+      align-items: flex-start;
+    }
+
     .como__steps {
       flex-direction: row;
       align-items: flex-start;

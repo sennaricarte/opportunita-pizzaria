@@ -57,7 +57,7 @@ const fotos = [
   </section>
 
   <section class="faixa" aria-label="Fotos da cozinha e da equipe">
-    <ul class="faixa__lista">
+    <ul class="faixa__lista" tabindex="0">
       {
         fotos.map(({ src, alt }) => (
           <li class="faixa__item">
@@ -182,6 +182,11 @@ const fotos = [
 </Base>
 
 <style>
+  .faixa__lista:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 4px;
+  }
+
   .faixa__lista {
     display: grid;
     grid-auto-flow: column;
@@ -242,7 +247,6 @@ const fotos = [
     font-size: var(--text-sm);
     line-height: 1.6;
     color: var(--preto);
-    opacity: 0.8;
   }
 
   .comunidade__leitura a {
