@@ -25,14 +25,20 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
       <Logo variant="header" priority={logoIsLcp} />
     </a>
 
-    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true" tabindex="-1" />
-    <label for="menu-toggle" class="menu-button" aria-label="Abrir menu de navegação">
+    <input
+      type="checkbox"
+      id="menu-toggle"
+      class="menu-toggle"
+      aria-label="Abrir menu de navegação"
+      aria-controls="menu-principal"
+    />
+    <label for="menu-toggle" class="menu-button" aria-hidden="true">
       <span class="menu-button__bar" aria-hidden="true"></span>
       <span class="menu-button__bar" aria-hidden="true"></span>
       <span class="menu-button__bar" aria-hidden="true"></span>
     </label>
 
-    <nav class="nav" aria-label="Principal">
+    <nav class="nav" id="menu-principal" aria-label="Principal">
       <a
         class="btn btn--primary btn--compact nav__inscricao"
         href={INSCRICAO_URL}
@@ -155,6 +161,11 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     background-color: currentColor;
     border-radius: 1px;
     transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .menu-toggle:focus-visible + .menu-button {
+    outline: 3px solid var(--amarelo);
+    outline-offset: 2px;
   }
 
   .menu-toggle:checked + .menu-button .menu-button__bar:nth-child(1) {
