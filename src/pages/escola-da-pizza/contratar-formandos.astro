@@ -68,15 +68,19 @@ const faq = [
     <div class="container">
       <h2 id="quem-titulo" class="section-title">Quem são os formandos</h2>
       <p class="bloco__texto">
-        A <a href="/escola-da-pizza/">Escola da Pizza</a> já formou mais de 70 pessoas. É um curso de pizzaiolo gratuito, com
+        A Escola da Pizza já formou mais de 70 pessoas. É um curso de pizzaiolo gratuito, com
         uma semana de aulas teóricas e prática intensiva na cozinha da
-        <a href="/sobre/">Opportunità</a>, em Poá. Quem conclui recebe certificação de capacitação
+        Opportunità, em Poá. Quem conclui recebe certificação de capacitação
         profissional em panificação e pizzaria.
       </p>
       <p class="bloco__texto">
-        As <a href="/escola-da-pizza/turmas/">turmas</a> acontecem em média uma vez por mês e são
+        As turmas acontecem em média uma vez por mês e são
         abertas a moradores de todo o Alto Tietê, sem exigir experiência prévia.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/escola-da-pizza/">Sobre a Escola da Pizza</a>
+        <a class="btn btn--outline" href="/escola-da-pizza/turmas/">Turmas da Escola</a>
+      </div>
     </div>
   </section>
 
@@ -87,10 +91,18 @@ const faq = [
         O processo é entrar em contato pelo WhatsApp para fazer a cotação e a reserva. A equipe
         atende empresas de Poá, do Alto Tietê e da região.
       </p>
-      <p class="bloco__texto">
-        <a href={whatsappEmpresas} target="_blank" rel="noopener noreferrer" aria-label="Falar com a equipe pelo WhatsApp (abre em nova aba)">Chame a equipe pelo WhatsApp</a>
-        e conte o que a sua empresa precisa.
-      </p>
+      <p class="bloco__texto">Conte à equipe o que a sua empresa precisa.</p>
+      <div class="acoes">
+        <a
+          class="btn btn--primary"
+          href={whatsappEmpresas}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chamar a equipe pelo WhatsApp (abre em nova aba)"
+        >
+          Chamar pelo WhatsApp
+        </a>
+      </div>
     </div>
   </section>
 
@@ -98,16 +110,21 @@ const faq = [
     <div class="container">
       <h2 id="apoio-titulo" class="section-title">Uma parceria com impacto</h2>
       <p class="bloco__texto">
-        O <a href="/instituto-recomecar/">Instituto Recomeçar</a> acompanha o desenvolvimento dos
+        O Instituto Recomeçar acompanha o desenvolvimento dos
         formandos depois do curso. Contratar quem passou pela Escola é abrir uma porta no mercado
         de trabalho para quem busca recomeçar.
       </p>
       <p class="bloco__texto">
-        Há outras formas de apoiar: <a href="/seja-patrocinador/">patrocinar a Escola da Pizza</a>
-        ou contratar <a href="/eventos-corporativos/">eventos corporativos com pizza</a>, cujo lucro
+        Há outras formas de apoiar: patrocinar a Escola da Pizza
+        ou contratar eventos corporativos com pizza, cujo lucro
         também financia o Instituto. Leia
-        <a href="/blog/reintegracao-de-egressos-pelo-trabalho/">como o trabalho reintegra egressos</a>.
+        como o trabalho reintegra egressos.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/seja-patrocinador/">Seja patrocinador</a>
+        <a class="btn btn--outline" href="/eventos-corporativos/">Eventos corporativos</a>
+        <a class="btn btn--outline" href="/blog/reintegracao-de-egressos-pelo-trabalho/">Reintegração pelo trabalho</a>
+      </div>
     </div>
   </section>
 
@@ -145,6 +162,17 @@ const faq = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .bloco {
     padding-block: var(--space-8);
   }

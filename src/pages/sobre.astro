@@ -107,7 +107,7 @@ const fotos = [
             <blockquote class="citacao">
               <p>
                 A Opportunità não é um negócio à parte. Ela é a extensão da
-                <a href="/escola-da-pizza/">Escola da Pizza</a>: a sala de aula prática
+                Escola da Pizza: a sala de aula prática
                 onde a turma aprende na cozinha, nos fornos da pizzaria, na Vila Açoreana.
               </p>
             </blockquote>
@@ -124,19 +124,19 @@ const fotos = [
         </ul>
         {
           postPizzariaSocial && (
-            <p class="comunidade__leitura">
-              Leia:{' '}
-              <a href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">
-                por que somos uma pizzaria social
+            <div class="acoes">
+              <a class="btn btn--outline" href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">
+                Por que somos uma pizzaria social
               </a>
-            </p>
+            </div>
           )
         }
-        <p class="comunidade__leitura">
-          Conheça o <a href="/cardapio/">cardápio de pizzas</a>, o
-          <a href="/delivery-pizza-poa/">delivery em Poá</a> e o
-          <a href="/espaco/">espaço para eventos</a>.
-        </p>
+        <div class="acoes">
+          <a class="btn btn--outline" href="/escola-da-pizza/">Escola da Pizza</a>
+          <a class="btn btn--outline" href="/cardapio/">Cardápio de pizzas</a>
+          <a class="btn btn--outline" href="/delivery-pizza-poa/">Delivery em Poá</a>
+          <a class="btn btn--outline" href="/espaco/">Espaço para eventos</a>
+        </div>
       </div>
     </div>
   </section>
@@ -187,6 +187,17 @@ const fotos = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .faixa__lista:focus-visible {
     outline: 3px solid var(--verde);
     outline-offset: 4px;

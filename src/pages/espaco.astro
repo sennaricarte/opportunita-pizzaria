@@ -111,16 +111,22 @@ const faq = [
       </p>
       <p>
         Quem contrata o espaço também apoia a causa. Cada contratação ajuda a financiar o
-        <a href="/instituto-recomecar/">Instituto Recomeçar</a>, que trabalha pela reintegração
+        Instituto Recomeçar, que trabalha pela reintegração
         de egressos do sistema prisional. A cozinha onde acontece a
-        <a href="/escola-da-pizza/">Escola da Pizza</a> funciona no mesmo endereço.
+        Escola da Pizza funciona no mesmo endereço.
       </p>
       <p>
         Se a sua empresa quer levar a pizza até o local do evento ou montar um workshop com o
-        time, veja os formatos de <a href="/eventos-corporativos/">eventos corporativos com pizza</a>.
-        Para conhecer o que servimos no dia a dia, consulte o <a href="/cardapio/">cardápio de pizzas</a>.
-        Se for uma confraternização de equipe, leia <a href="/blog/confraternizacao-de-empresa-com-pizza-em-poa/">como organizar a confraternização de empresa com pizza</a>.
+        time, há formatos de eventos corporativos com pizza. Para uma confraternização de
+        equipe, veja também o guia de como organizar o evento.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/eventos-corporativos/">Eventos corporativos com pizza</a>
+        <a class="btn btn--outline" href="/blog/confraternizacao-de-empresa-com-pizza-em-poa/">Como organizar a confraternização</a>
+        <a class="btn btn--outline" href="/cardapio/">Cardápio de pizzas</a>
+        <a class="btn btn--outline" href="/escola-da-pizza/">Escola da Pizza</a>
+        <a class="btn btn--outline" href="/instituto-recomecar/">Instituto Recomeçar</a>
+      </div>
     </div>
   </section>
 
@@ -196,6 +202,17 @@ const faq = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .hero__endereco {
     font-style: normal;
     font-size: var(--text-base);

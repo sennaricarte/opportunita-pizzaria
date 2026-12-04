@@ -435,24 +435,28 @@ const faq = [
 
       {
         postComoFunciona && (
-          <p class="publico__leitura">
-            Quer saber mais? Leia:{' '}
-            <a href="/blog/como-funciona-a-escola-da-pizza/">
+          <div class="acoes">
+            <a class="btn btn--outline" href="/blog/como-funciona-a-escola-da-pizza/">
               Como funciona a Escola da Pizza
             </a>
-          </p>
+          </div>
         )
       }
 
       <p class="publico__leitura">
-        A Escola é mantida pelo <a href="/instituto-recomecar/">Instituto Recomeçar</a> e funciona
-        na cozinha da <a href="/sobre/">Opportunità, pizzaria social em Poá</a>. Leia também
-        <a href="/blog/reintegracao-de-egressos-pelo-trabalho/">como o trabalho reintegra egressos</a>.
-        Veja como funcionam as <a href="/escola-da-pizza/turmas/">turmas</a>. Empresas podem
-        <a href="/escola-da-pizza/contratar-formandos/">contratar formandos</a>,
-        <a href="/seja-patrocinador/">patrocinar novas turmas</a> ou contratar
-        <a href="/eventos-corporativos/">eventos corporativos</a> para apoiar a formação.
+        A Escola é mantida pelo Instituto Recomeçar e funciona
+        na cozinha da Opportunità, pizzaria social em Poá. Empresas podem contratar formandos,
+        patrocinar novas turmas ou contratar eventos corporativos para apoiar a formação.
       </p>
+      <div class="acoes">
+        <a class="btn btn--outline" href="/escola-da-pizza/turmas/">Como funcionam as turmas</a>
+        <a class="btn btn--outline" href="/escola-da-pizza/contratar-formandos/">Contratar formandos</a>
+        <a class="btn btn--outline" href="/seja-patrocinador/">Patrocinar novas turmas</a>
+        <a class="btn btn--outline" href="/eventos-corporativos/">Eventos corporativos</a>
+        <a class="btn btn--outline" href="/instituto-recomecar/">Instituto Recomeçar</a>
+        <a class="btn btn--outline" href="/sobre/">Sobre a Opportunità</a>
+        <a class="btn btn--outline" href="/blog/reintegracao-de-egressos-pelo-trabalho/">Reintegração pelo trabalho</a>
+      </div>
 
       <aside class="publico__info" aria-label="Informações sobre o processo seletivo">
         <p>
@@ -476,17 +480,20 @@ const faq = [
               {
                 pergunta === 'Como faço para me inscrever?' ? (
                   <p class="faq__resposta">
-                    A inscrição é feita pelo{' '}
+                    A inscrição é feita pelo formulário online, seguida de entrevista para conhecer
+                    seu perfil e disponibilidade.
+                  </p>
+                  <div class="acoes">
                     <a
+                      class="btn btn--primary"
                       href={INSCRICAO_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="formulário online (abre em nova aba)"
+                      aria-label="Abrir o formulário de inscrição (abre em nova aba)"
                     >
-                      formulário online
+                      Abrir formulário de inscrição
                     </a>
-                    , seguida de entrevista para conhecer seu perfil e disponibilidade.
-                  </p>
+                  </div>
                 ) : (
                   <p class="faq__resposta">{resposta}</p>
                 )
@@ -530,6 +537,17 @@ const faq = [
 </Base>
 
 <style>
+  .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+
+  .acoes a.btn {
+    text-decoration: none;
+  }
+
   .resultados {
     padding-block: var(--space-8);
     background-color: var(--branco);
