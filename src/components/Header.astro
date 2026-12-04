@@ -40,7 +40,7 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
         rel="noopener noreferrer"
         aria-label="Inscreva-se na Escola (abre em nova aba)"
       >
-        Inscreva-se na Escola
+        Inscreva-se{" "}<span class="nav__inscricao-extra">na Escola</span>
       </a>
       <ul class="nav__list">
         {
@@ -100,13 +100,12 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     top: 0;
     z-index: 100;
     min-height: 5.5rem;
-    background-color: var(--verde);
+    background-color: var(--preto);
     color: var(--branco);
-    box-shadow: 0 2px 12px rgb(0 0 0 / 12%);
+    border-bottom: 3px solid var(--verde);
   }
 
   .header__inner {
-    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -142,7 +141,7 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     width: 2.75rem;
     height: 2.75rem;
     padding: var(--space-2);
-    border: 2px solid rgb(255 255 255 / 30%);
+    border: 2px solid rgb(255 255 255 / 35%);
     border-radius: var(--radius);
     background: transparent;
     cursor: pointer;
@@ -179,8 +178,11 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     flex-direction: column;
     gap: var(--space-5);
     padding: var(--space-5) var(--space-6) var(--space-6);
-    background-color: var(--verde-escuro);
+    background-color: var(--preto);
     border-top: 1px solid rgb(255 255 255 / 12%);
+    box-shadow: 0 12px 24px rgb(0 0 0 / 25%);
+    max-height: calc(100vh - 5.5rem);
+    overflow-y: auto;
     visibility: hidden;
     opacity: 0;
     pointer-events: none;
@@ -204,25 +206,31 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
 
   .nav__link {
     display: block;
-    padding: var(--space-3) var(--space-2);
-    font-size: var(--text-sm);
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-base);
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    white-space: nowrap;
     text-decoration: none;
-    color: var(--branco);
-    border-radius: calc(var(--radius) / 2);
-    transition: background-color 0.15s ease;
+    color: var(--preto);
+    background-color: var(--creme);
+    transition: background-color 0.15s ease, color 0.15s ease;
   }
 
   .nav__link:hover,
   .nav__link:focus-visible {
-    background-color: rgb(255 255 255 / 10%);
+    background-color: var(--amarelo);
     outline: none;
   }
 
   .nav__link--active {
-    background-color: rgb(255 255 255 / 15%);
+    color: var(--branco);
+    background-color: var(--verde);
+  }
+
+  .nav__link--active:hover,
+  .nav__link--active:focus-visible {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
   }
 
   .cta {
@@ -248,24 +256,22 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     outline-offset: 2px;
   }
 
-  @media (min-width: 64rem) {
+  @media (min-width: 80rem) {
     .menu-button {
       display: none;
     }
 
-    .header__inner {
-      position: relative;
-    }
 
     .nav {
       display: flex;
       position: static;
       flex: 1;
       flex-direction: row;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
-      justify-content: flex-end;
-      gap: var(--space-3);
+      justify-content: space-between;
+      gap: var(--space-2);
+      box-shadow: none;
       padding: 0;
       background: transparent;
       border: none;
@@ -277,21 +283,52 @@ const logoIsLcp = path === '/espaco' || path === '/instituto-recomecar';
     .nav__list {
       order: 1;
       flex-direction: row;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       align-items: center;
-      justify-content: flex-end;
-      gap: var(--space-1);
+      justify-content: center;
+      flex: 0 1 auto;
+      margin-inline: auto;
     }
 
     .nav__inscricao {
       order: 2;
       width: auto;
+      white-space: nowrap;
+    }
+
+    .header__inner {
+      gap: var(--space-2);
+    }
+
+    .nav__list {
+      gap: 1px;
+      background-color: rgb(255 255 255 / 25%);
+      border: 1px solid rgb(255 255 255 / 25%);
     }
 
     .nav__link {
-      padding: var(--space-2) var(--space-3);
-      font-size: 0.75rem;
-      letter-spacing: 0.08em;
+      padding: 0.6rem 0.45rem;
+      font-size: 0.8125rem;
+    }
+
+    .nav__inscricao-extra {
+      display: none;
+    }
+
+    .cta {
+      padding-inline: var(--space-4);
+    }
+
+    .nav__inscricao {
+      color: var(--branco);
+      background-color: transparent;
+      border: 2px solid var(--branco);
+    }
+
+    .nav__inscricao:hover,
+    .nav__inscricao:focus-visible {
+      color: var(--preto);
+      background-color: var(--branco);
     }
 
     .cta {
