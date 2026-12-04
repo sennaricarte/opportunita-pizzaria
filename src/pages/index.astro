@@ -253,9 +253,13 @@ const turmasTexto =
       <p class="faixa-rotulo">Espaço e eventos</p>
       <h2 id="mais-titulo" class="section-title">Eventos na Opportunità</h2>
       <p class="mais__texto">
-        <a href="/espaco/">Alugue o Espaço Opportunità para eventos de até 50 pessoas</a> ou
-        contrate <a href="/eventos-corporativos/">eventos corporativos com pizza em Poá e região</a>.
-        Cada contratação apoia o <a href="/instituto-recomecar/">Instituto Recomeçar</a>.
+        Alugue o Espaço Opportunità para eventos de até 50 pessoas ou contrate eventos
+        corporativos com pizza em Poá e região. Cada contratação apoia o Instituto Recomeçar.
+      </p>
+      <p class="mais__links">
+        <a href="/espaco/">Espaço para eventos em Poá</a>
+        <a href="/eventos-corporativos/">Eventos corporativos com pizza</a>
+        <a href="/instituto-recomecar/">Instituto Recomeçar</a>
       </p>
     </div>
   </section>
@@ -417,17 +421,32 @@ const turmasTexto =
     line-height: 1.7;
   }
 
-  .mais__texto a {
-    color: var(--preto);
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .mais__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
   }
 
-  .mais__texto a:hover,
-  .mais__texto a:focus-visible {
-    color: var(--verde-escuro);
+  .mais__links a {
+    padding: 0.7rem 1.25rem;
+    font-weight: 600;
+    color: var(--branco);
+    background-color: var(--preto);
+    border-radius: var(--radius);
+    text-decoration: none;
+  }
+
+  .mais__links a:hover,
+  .mais__links a:focus-visible {
+    background-color: var(--verde-escuro);
     outline: none;
+  }
+
+  .mais__links a:focus-visible {
+    outline: 3px solid var(--branco);
+    outline-offset: 2px;
   }
 
   .horario {
