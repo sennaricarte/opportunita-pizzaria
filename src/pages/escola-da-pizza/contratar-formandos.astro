@@ -1,0 +1,232 @@
+---
+import Base from '../../layouts/Base.astro';
+import { WHATSAPP_INSTITUCIONAL } from '../../config/site';
+
+// Confirmado pelo cliente (04/12/2026): a contratação começa por contato no WhatsApp, para cotação e reserva.
+// Não publicar valores, prazos, número de formandos disponíveis nem garantias de contratação.
+const whatsappEmpresas = `https://wa.me/${WHATSAPP_INSTITUCIONAL}?text=${encodeURIComponent(
+  'Olá! Sou empresa e gostaria de contratar formandos da Escola da Pizza.',
+)}`;
+
+const faq = [
+  {
+    pergunta: 'Como funciona a contratação?',
+    resposta:
+      'O processo é entrar em contato pelo WhatsApp para fazer a cotação e a reserva.',
+  },
+  {
+    pergunta: 'Quem são os formandos?',
+    resposta:
+      'Pessoas que concluíram a Escola da Pizza, curso gratuito de uma semana com aulas teóricas e prática na cozinha da Opportunità, e receberam certificação em panificação e pizzaria.',
+  },
+  {
+    pergunta: 'Preciso ser uma pizzaria?',
+    resposta:
+      'Não. A Escola mantém parcerias com empresas interessadas em contratar. Conte no WhatsApp o que a sua empresa precisa.',
+  },
+  {
+    pergunta: 'O que a parceria apoia?',
+    resposta:
+      'A Escola da Pizza é financiada pelo lucro da Opportunità, que vai integralmente para o Instituto Recomeçar, que atua na reintegração de egressos do sistema prisional pelo trabalho.',
+  },
+] as const;
+---
+
+<Base
+  title="Contrate Formandos da Escola da Pizza | Empresas"
+  description="Empresas podem contratar formandos da Escola da Pizza, em Poá. O processo começa por contato no WhatsApp, para cotação e reserva."
+  appendSiteName={false}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Escola da Pizza', path: '/escola-da-pizza/' },
+    { name: 'Contratar formandos', path: '/escola-da-pizza/contratar-formandos/' },
+  ]}
+>
+  <section class="hero hero--green" aria-labelledby="hero-titulo">
+    <div class="container hero__inner hero__inner--narrow">
+      <p class="hero__eyebrow">Para empresas</p>
+      <h1 id="hero-titulo" class="hero__title">Contrate formandos da Escola da Pizza</h1>
+      <p class="hero__subtitle">
+        Profissionais formados na cozinha de uma pizzaria de verdade, com acompanhamento do
+        Instituto Recomeçar. O primeiro contato é pelo WhatsApp.
+      </p>
+      <div class="hero__acoes">
+        <a
+          class="btn btn--primary"
+          href={whatsappEmpresas}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Falar com a equipe pelo WhatsApp (abre em nova aba)"
+        >
+          Falar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="quem-titulo">
+    <div class="container">
+      <h2 id="quem-titulo" class="section-title">Quem são os formandos</h2>
+      <p class="bloco__texto">
+        A <a href="/escola-da-pizza/">Escola da Pizza</a> é um curso de pizzaiolo gratuito, com
+        uma semana de aulas teóricas e prática intensiva na cozinha da
+        <a href="/sobre/">Opportunità</a>, em Poá. Quem conclui recebe certificação de capacitação
+        profissional em panificação e pizzaria.
+      </p>
+      <p class="bloco__texto">
+        As <a href="/escola-da-pizza/turmas/">turmas</a> acontecem em média uma vez por mês e são
+        abertas a moradores de todo o Alto Tietê, sem exigir experiência prévia.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco bloco--alt" aria-labelledby="como-titulo">
+    <div class="container">
+      <h2 id="como-titulo" class="section-title">Como contratar</h2>
+      <p class="bloco__texto">
+        O processo é entrar em contato pelo WhatsApp para fazer a cotação e a reserva. A equipe
+        atende empresas de Poá, do Alto Tietê e da região.
+      </p>
+      <p class="bloco__texto">
+        <a href={whatsappEmpresas} target="_blank" rel="noopener noreferrer" aria-label="Falar com a equipe pelo WhatsApp (abre em nova aba)">Chame a equipe pelo WhatsApp</a>
+        e conte o que a sua empresa precisa.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="apoio-titulo">
+    <div class="container">
+      <h2 id="apoio-titulo" class="section-title">Uma parceria com impacto</h2>
+      <p class="bloco__texto">
+        O <a href="/instituto-recomecar/">Instituto Recomeçar</a> acompanha o desenvolvimento dos
+        formandos depois do curso. Contratar quem passou pela Escola é abrir uma porta no mercado
+        de trabalho para quem busca recomeçar.
+      </p>
+      <p class="bloco__texto">
+        Há outras formas de apoiar: <a href="/seja-patrocinador/">patrocinar a Escola da Pizza</a>
+        ou contratar <a href="/eventos-corporativos/">eventos corporativos com pizza</a>, cujo lucro
+        também financia o Instituto. Leia
+        <a href="/blog/reintegracao-de-egressos-pelo-trabalho/">como o trabalho reintegra egressos</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco bloco--alt" aria-labelledby="faq-titulo">
+    <div class="container">
+      <h2 id="faq-titulo" class="section-title">Perguntas frequentes</h2>
+      <dl class="faq__lista">
+        {
+          faq.map(({ pergunta, resposta }) => (
+            <div>
+              <dt class="faq__pergunta">{pergunta}</dt>
+              <dd class="faq__resposta">{resposta}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-titulo">
+    <div class="container cta__inner">
+      <h2 id="cta-titulo" class="cta__title">Fale com a equipe</h2>
+      <p class="cta__text">Entre em contato pelo WhatsApp para fazer a cotação e a reserva.</p>
+      <a
+        class="btn btn--primary"
+        href={whatsappEmpresas}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar com a equipe pelo WhatsApp (abre em nova aba)"
+      >
+        Falar pelo WhatsApp
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .bloco {
+    padding-block: var(--space-8);
+  }
+
+  .bloco--alt {
+    background-color: var(--branco);
+    border-block: 1px solid rgb(27 107 58 / 10%);
+  }
+
+  .bloco__texto,
+  .bloco__passos,
+  .bloco__lista {
+    margin-top: var(--space-4);
+    max-width: 62ch;
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .bloco__passos {
+    padding-left: 1.25rem;
+    list-style: decimal;
+  }
+
+  .bloco__lista {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  .bloco a:not(.btn) {
+    color: var(--verde);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .faq__lista {
+    margin-top: var(--space-5);
+    display: grid;
+    gap: var(--space-4);
+    max-width: 62ch;
+  }
+
+  .faq__pergunta {
+    font-weight: 600;
+    color: var(--verde-escuro);
+  }
+
+  .faq__resposta {
+    margin-top: var(--space-1);
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .cta {
+    padding-block: var(--space-8);
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+  }
+
+  .cta__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-5);
+    text-align: center;
+  }
+
+  .cta__title {
+    font-size: var(--text-2xl);
+    font-weight: 600;
+  }
+
+  .cta__text {
+    font-size: var(--text-base);
+    opacity: 0.9;
+    max-width: 44ch;
+  }
+
+  .hero__acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+</style>

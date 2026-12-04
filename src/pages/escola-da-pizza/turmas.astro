@@ -1,0 +1,226 @@
+---
+import Base from '../../layouts/Base.astro';
+import { INSCRICAO_URL } from '../../config/site';
+
+// Confirmado pelo cliente (04/12/2026): uma turma por mês em média, sem datas fixas.
+// Datas só para quem já se inscreveu no formulário. Não publicar calendário nem número de vagas.
+const faq = [
+  {
+    pergunta: 'Quando abre a próxima turma?',
+    resposta:
+      'A Escola realiza em média uma turma por mês, sem datas fixas. As datas são divulgadas para quem já se inscreveu pelo formulário online.',
+  },
+  {
+    pergunta: 'Preciso me inscrever de novo a cada turma?',
+    resposta:
+      'Faça a inscrição pelo formulário online e aguarde o contato da equipe, que informa as datas e conduz a entrevista.',
+  },
+  {
+    pergunta: 'Quanto tempo dura cada turma?',
+    resposta: 'O curso dura uma semana, com aulas teóricas e prática intensiva na cozinha da Opportunità.',
+  },
+  {
+    pergunta: 'Tem custo?',
+    resposta: 'Não. A Escola da Pizza é gratuita e financiada pelo lucro da pizzaria.',
+  },
+  {
+    pergunta: 'Preciso ter experiência?',
+    resposta: 'Não. O programa foi pensado para quem está começando do zero.',
+  },
+] as const;
+---
+
+<Base
+  title="Turmas da Escola da Pizza: como funcionam e inscrição"
+  description="Uma turma por mês, em média, sem datas fixas. Veja como funcionam as turmas do curso de pizzaiolo gratuito da Escola da Pizza, em Poá, e como se inscrever."
+  appendSiteName={false}
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Escola da Pizza', path: '/escola-da-pizza/' },
+    { name: 'Turmas', path: '/escola-da-pizza/turmas/' },
+  ]}
+>
+  <section class="hero hero--green" aria-labelledby="hero-titulo">
+    <div class="container hero__inner hero__inner--narrow">
+      <p class="hero__eyebrow">Escola da Pizza</p>
+      <h1 id="hero-titulo" class="hero__title">Turmas da Escola da Pizza</h1>
+      <p class="hero__subtitle">
+        Curso de pizzaiolo gratuito em Poá, com em média uma turma por mês. Não há datas fixas:
+        quem se inscreve recebe o contato da equipe quando a próxima turma é marcada.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="funciona-titulo">
+    <div class="container">
+      <h2 id="funciona-titulo" class="section-title">Como funcionam as turmas</h2>
+      <p class="bloco__texto">
+        A <a href="/escola-da-pizza/">Escola da Pizza</a> realiza em média uma turma por mês. Como
+        não existe calendário fixo, a divulgação das datas é feita para quem já se inscreveu pelo
+        formulário online.
+      </p>
+      <p class="bloco__texto">
+        Cada turma dura uma semana, com aulas teóricas e prática intensiva na cozinha da
+        <a href="/sobre/">Opportunità</a>, a pizzaria social da Vila Açoreana. Quem conclui recebe
+        certificação de capacitação profissional em panificação e pizzaria.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco bloco--alt" aria-labelledby="quem-titulo">
+    <div class="container">
+      <h2 id="quem-titulo" class="section-title">Quem pode participar</h2>
+      <p class="bloco__texto">
+        A Escola é aberta a moradores de todo o Alto Tietê: Poá, Suzano, Ferraz de Vasconcelos,
+        Itaquaquecetuba, Mogi das Cruzes, Arujá, Guararema, Biritiba Mirim, Salesópolis e Santa
+        Isabel. Não é preciso ter experiência na cozinha.
+      </p>
+      <p class="bloco__texto">
+        O processo seletivo é feito por inscrição e entrevista. A equipe busca comprometimento,
+        disponibilidade e vontade de recomeçar. O
+        <a href="/instituto-recomecar/">Instituto Recomeçar</a> acompanha a formação.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="inscricao-titulo">
+    <div class="container">
+      <h2 id="inscricao-titulo" class="section-title">Como se inscrever</h2>
+      <ol class="bloco__passos">
+        <li>Preencha o formulário de inscrição online.</li>
+        <li>Aguarde o contato da equipe para a entrevista.</li>
+        <li>Receba a data da turma e compareça à cozinha da Opportunità, em Poá.</li>
+      </ol>
+      <p class="bloco__texto">
+        Quer saber o que se aprende? Leia
+        <a href="/blog/como-funciona-a-escola-da-pizza/">como funciona a Escola da Pizza</a> e
+        <a href="/blog/como-virar-pizzaiolo/">como virar pizzaiolo</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco bloco--alt" aria-labelledby="depois-titulo">
+    <div class="container">
+      <h2 id="depois-titulo" class="section-title">Depois da turma</h2>
+      <p class="bloco__texto">
+        O Instituto Recomeçar acompanha o desenvolvimento dos formandos. A Escola mantém parcerias
+        com empresas interessadas em contratar e apoia quem deseja empreender no setor de
+        alimentação. Se a sua empresa quer contratar, veja como
+        <a href="/escola-da-pizza/contratar-formandos/">contratar formandos da Escola da Pizza</a>.
+        Quer apoiar as próximas turmas? Conheça o <a href="/seja-patrocinador/">patrocínio</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="faq-titulo">
+    <div class="container">
+      <h2 id="faq-titulo" class="section-title">Perguntas frequentes sobre as turmas</h2>
+      <dl class="faq__lista">
+        {
+          faq.map(({ pergunta, resposta }) => (
+            <div>
+              <dt class="faq__pergunta">{pergunta}</dt>
+              <dd class="faq__resposta">{resposta}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-titulo">
+    <div class="container cta__inner">
+      <h2 id="cta-titulo" class="cta__title">Garanta a sua vaga na próxima turma</h2>
+      <p class="cta__text">Inscreva-se agora e receba as datas assim que a turma for marcada.</p>
+      <a
+        class="btn btn--primary"
+        href={INSCRICAO_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Quero me inscrever na Escola da Pizza (abre em nova aba)"
+      >
+        Quero me inscrever
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .bloco {
+    padding-block: var(--space-8);
+  }
+
+  .bloco--alt {
+    background-color: var(--branco);
+    border-block: 1px solid rgb(27 107 58 / 10%);
+  }
+
+  .bloco__texto,
+  .bloco__passos,
+  .bloco__lista {
+    margin-top: var(--space-4);
+    max-width: 62ch;
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .bloco__passos {
+    padding-left: 1.25rem;
+    list-style: decimal;
+  }
+
+  .bloco__lista {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  .bloco a:not(.btn) {
+    color: var(--verde);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .faq__lista {
+    margin-top: var(--space-5);
+    display: grid;
+    gap: var(--space-4);
+    max-width: 62ch;
+  }
+
+  .faq__pergunta {
+    font-weight: 600;
+    color: var(--verde-escuro);
+  }
+
+  .faq__resposta {
+    margin-top: var(--space-1);
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .cta {
+    padding-block: var(--space-8);
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+  }
+
+  .cta__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-5);
+    text-align: center;
+  }
+
+  .cta__title {
+    font-size: var(--text-2xl);
+    font-weight: 600;
+  }
+
+  .cta__text {
+    font-size: var(--text-base);
+    opacity: 0.9;
+    max-width: 44ch;
+  }
+</style>
