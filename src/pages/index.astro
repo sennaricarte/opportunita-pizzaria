@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { getCollection, getEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Mascote from '../components/Mascote.astro';
+import PostCard from '../components/PostCard.astro';
 import Parceiros from '../components/Parceiros.astro';
 import StatsBand from '../components/StatsBand.astro';
 import { rasterFormats } from '../utils/image';
@@ -271,10 +272,7 @@ const turmasTexto =
           <ul class="blog-home__lista" role="list">
             {postsBlog.map((post) => (
               <li>
-                <a class="blog-home__link" href={`/blog/${post.id}/`}>
-                  {post.data.titulo}
-                </a>
-                <p>{post.data.descricao}</p>
+                <PostCard post={post} headingLevel="h3" />
               </li>
             ))}
           </ul>
@@ -389,31 +387,6 @@ const turmasTexto =
     display: grid;
     gap: var(--space-4);
     margin-top: var(--space-5);
-  }
-
-  .blog-home__lista li {
-    padding: var(--space-4);
-    background-color: var(--branco);
-    border: 1px solid rgb(27 107 58 / 12%);
-    border-radius: var(--radius);
-  }
-
-  .blog-home__link {
-    font-weight: 600;
-    color: var(--verde-escuro);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .blog-home__link:hover,
-  .blog-home__link:focus-visible {
-    color: var(--verde);
-  }
-
-  .blog-home__lista p {
-    margin-top: var(--space-2);
-    font-size: var(--text-base);
-    line-height: 1.6;
   }
 
   .blog-home__todos {
