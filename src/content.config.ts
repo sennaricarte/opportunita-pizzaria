@@ -56,6 +56,8 @@ const blog = defineCollection({
   schema: ({ image }) =>
     z.object({
       titulo: z.string(),
+      // Título da aba/SERP (até ~60 caracteres). Se ausente, usa `titulo` + sufixo do blog.
+      tituloSeo: z.string().max(65).optional(),
       descricao: z.string().max(155),
       dataPublicacao: z.coerce.date(),
       dataAtualizacao: z.coerce.date().optional(),

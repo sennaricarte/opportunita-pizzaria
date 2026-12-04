@@ -1,5 +1,6 @@
 ---
 titulo: "Curso de pizzaiolo gratuito no Alto Tietê: como funciona a Escola da Pizza"
+tituloSeo: "Curso de pizzaiolo gratuito no Alto Tietê | Opportunità"
 descricao: "Curso de pizzaiolo gratuito no Alto Tietê: como funciona a Escola da Pizza em Poá, quem pode participar e como se inscrever."
 dataPublicacao: 2026-09-25
 categoria: escola-da-pizza
@@ -83,3 +84,5 @@ Para conhecer os resultados da Escola — turmas, histórias e o impacto do prog
 Se você mora na região, quer aprender o ofício de pizzaiolo e busca uma formação gratuita com prática real, a Escola da Pizza foi feita para isso. O curso de pizzaiolo em Poá une técnica, desenvolvimento pessoal e caminho de trabalho — sustentado por uma pizzaria social cujo lucro inteiro volta para a causa.
 
 Inscreva-se, conte sua história na entrevista e dê o próximo passo. A cozinha da Opportunità está aberta para quem quer recomeçar.
+
+Veja também a página da [Escola da Pizza](/escola-da-pizza/), o [cardápio de pizzas](/cardapio/) feito na mesma cozinha e o [Espaço Opportunità](/espaco/) para eventos de até 50 pessoas.

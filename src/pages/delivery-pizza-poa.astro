@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
 import {
   AREAS_ENTREGA,
   CARDAPIO_URL,
@@ -8,6 +9,35 @@ import {
 } from '../config/site';
 
 // Sem tempo de entrega, taxa ou pedido mínimo: publicar só com confirmação do cliente.
+const pizzasDestaque = (await getCollection('pizzas')).filter((p) => p.data.destaque);
+
+const faq = [
+  {
+    pergunta: 'Quais cidades a Opportunità atende com delivery?',
+    resposta:
+      'Poá, Suzano, Itaquaquecetuba, Ferraz de Vasconcelos e Cidade Kemel, que fica em Poá.',
+  },
+  {
+    pergunta: 'Em que dias e horários posso pedir?',
+    resposta:
+      'De quarta a sexta, das 15h às 23h50. No sábado e no domingo, das 17h às 23h50. Segunda e terça a pizzaria fecha.',
+  },
+  {
+    pergunta: 'Como faço o pedido?',
+    resposta:
+      'Pelo WhatsApp (11) 96244-8909, pelo cardápio digital na Brendi ou pelo telefone (11) 4634-1149.',
+  },
+  {
+    pergunta: 'Qual é a taxa de entrega e o prazo?',
+    resposta:
+      'Taxa e prazo dependem do endereço. Informe a sua localização ao pedir e a equipe confirma as condições.',
+  },
+  {
+    pergunta: 'Para onde vai o lucro da pizza?',
+    resposta:
+      'Cem por cento do lucro financia o Instituto Recomeçar, que atua na reintegração de egressos do sistema prisional pelo trabalho.',
+  },
+] as const;
 ---
 
 <Base
@@ -95,6 +125,54 @@ import {
       </p>
     </div>
   </section>
+  <section class="bloco bloco--alt" aria-labelledby="pizzas-titulo">
+    <div class="container">
+      <h2 id="pizzas-titulo" class="section-title">Pizzas em destaque no delivery</h2>
+      <p class="bloco__texto">
+        Todas as pizzas são feitas na cozinha da sede, em Poá. Algumas das pizzas em destaque:
+      </p>
+      <ul class="bloco__lista" role="list">
+        {pizzasDestaque.map((pizza) => <li>{pizza.data.nome}</li>)}
+      </ul>
+      <p class="bloco__texto">
+        Veja a lista completa no <a href="/cardapio/">cardápio de pizzas artesanais</a>, com
+        sabores tradicionais, especiais e doces.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="proposito-titulo">
+    <div class="container">
+      <h2 id="proposito-titulo" class="section-title">Pizza com propósito em Poá</h2>
+      <p class="bloco__texto">
+        A Opportunità é uma <a href="/blog/por-que-a-opportunita-e-uma-pizzaria-social/">pizzaria social</a>.
+        Cada pedido gera trabalho para a equipe e todo o lucro vai para o
+        <a href="/instituto-recomecar/">Instituto Recomeçar</a>. Na mesma cozinha funciona a
+        <a href="/escola-da-pizza/">Escola da Pizza</a>, um curso de pizzaiolo gratuito para a
+        região.
+      </p>
+      <p class="bloco__texto">
+        Vai fazer uma confraternização? Veja o <a href="/espaco/">espaço para eventos em Poá</a>
+        ou os <a href="/eventos-corporativos/">eventos corporativos com pizza</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="bloco bloco--alt" aria-labelledby="faq-titulo">
+    <div class="container">
+      <h2 id="faq-titulo" class="section-title">Perguntas frequentes sobre o delivery</h2>
+      <dl class="faq__lista">
+        {
+          faq.map(({ pergunta, resposta }) => (
+            <div>
+              <dt class="faq__pergunta">{pergunta}</dt>
+              <dd class="faq__resposta">{resposta}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
 </Base>
 
 <style>
@@ -154,6 +232,24 @@ import {
   .bloco__passos {
     padding-left: 1.25rem;
     list-style: decimal;
+  }
+
+  .faq__lista {
+    margin-top: var(--space-5);
+    display: grid;
+    gap: var(--space-4);
+    max-width: 62ch;
+  }
+
+  .faq__pergunta {
+    font-weight: 600;
+    color: var(--verde-escuro);
+  }
+
+  .faq__resposta {
+    margin-top: var(--space-1);
+    font-size: var(--text-base);
+    line-height: 1.7;
   }
 
   .bloco a {

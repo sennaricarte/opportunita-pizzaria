@@ -1,5 +1,6 @@
 ---
 titulo: "Como virar pizzaiolo: o que aprender e por onde começar"
+tituloSeo: "Como virar pizzaiolo: o que aprender | Opportunità"
 descricao: "Como virar pizzaiolo: o que aprender, como começar sem experiência e o que observar em um curso. Veja o caminho e como a Escola da Pizza ajuda."
 dataPublicacao: 2026-10-19
 categoria: carreira-e-qualificacao

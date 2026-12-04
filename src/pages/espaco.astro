@@ -23,11 +23,40 @@ const idealPara = [
   'Reuniões comunitárias',
 ] as const;
 
+// Sem valores, regras de bufê ou fotos internas: publicar só com confirmação do cliente.
+const faq = [
+  {
+    pergunta: 'Qual é a capacidade do Espaço Opportunità?',
+    resposta: 'O espaço recebe eventos de até 50 pessoas.',
+  },
+  {
+    pergunta: 'Onde fica o espaço?',
+    resposta:
+      'Na sede da Opportunità, na Av. Vital Brasil, 478, Vila Açoreana, em Poá. A região tem estacionamento e fácil acesso para quem vem do ABC Paulista.',
+  },
+  {
+    pergunta: 'Que tipos de evento posso fazer?',
+    resposta:
+      'Aniversários, workshops, encontros corporativos, confraternizações e reuniões comunitárias.',
+  },
+  {
+    pergunta: 'Como consulto datas e condições?',
+    resposta:
+      'Pelo WhatsApp. Informe a data, o número de convidados e o tipo de evento, e a equipe retorna com a disponibilidade.',
+  },
+  {
+    pergunta: 'O que a contratação apoia?',
+    resposta:
+      'Cada contratação apoia o Instituto Recomeçar, que atua na reintegração de egressos do sistema prisional pelo trabalho.',
+  },
+] as const;
+
 ---
 
 <Base
-  title="Espaço para Eventos em Poá"
-  description="Alugue o Espaço Opportunità em Poá para eventos de até 50 pessoas. Aniversários, workshops e confraternizações na Av. Vital Brasil, 478 — Vila Açoreana."
+  title="Espaço para Eventos em Poá, até 50 pessoas | Opportunità"
+  appendSiteName={false}
+  description="Espaço para eventos em Poá com capacidade para até 50 pessoas: aniversários, workshops e confraternizações na Av. Vital Brasil, 478, Vila Açoreana."
   breadcrumbs={[
     { name: 'Home', path: '/' },
     { name: 'Espaço Opportunità', path: '/espaco/' },
@@ -64,6 +93,44 @@ const idealPara = [
           ))
         }
       </ul>
+    </div>
+  </section>
+
+  <section class="sobre-espaco" aria-labelledby="sobre-espaco-titulo">
+    <div class="container sobre-espaco__inner">
+      <h2 id="sobre-espaco-titulo" class="section-title">Um espaço para celebrar com propósito</h2>
+      <p>
+        O Espaço Opportunità fica dentro da sede da pizzaria social, na Vila Açoreana, em Poá.
+        O ambiente combina decoração rústica e moderna e comporta até 50 pessoas. É um formato
+        pensado para encontros menores, mais próximos e sem a estrutura de um grande salão.
+      </p>
+      <p>
+        Quem contrata o espaço também apoia a causa. Cada contratação ajuda a financiar o
+        <a href="/instituto-recomecar/">Instituto Recomeçar</a>, que trabalha pela reintegração
+        de egressos do sistema prisional. A cozinha onde acontece a
+        <a href="/escola-da-pizza/">Escola da Pizza</a> funciona no mesmo endereço.
+      </p>
+      <p>
+        Se a sua empresa quer levar a pizza até o local do evento ou montar um workshop com o
+        time, veja os formatos de <a href="/eventos-corporativos/">eventos corporativos com pizza</a>.
+        Para conhecer o que servimos no dia a dia, consulte o <a href="/cardapio/">cardápio de pizzas</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-titulo">
+    <div class="container faq__inner">
+      <h2 id="faq-titulo" class="section-title">Perguntas frequentes</h2>
+      <dl class="faq__lista">
+        {
+          faq.map(({ pergunta, resposta }) => (
+            <div class="faq__item">
+              <dt class="faq__pergunta">{pergunta}</dt>
+              <dd class="faq__resposta">{resposta}</dd>
+            </div>
+          ))
+        }
+      </dl>
     </div>
   </section>
 
@@ -163,6 +230,49 @@ const idealPara = [
     color: var(--verde);
     background-color: rgb(27 107 58 / 10%);
     border-radius: 50%;
+  }
+
+  .sobre-espaco {
+    padding-block: var(--space-8);
+    background-color: var(--branco);
+    border-block: 1px solid rgb(27 107 58 / 10%);
+  }
+
+  .sobre-espaco__inner p {
+    margin-top: var(--space-4);
+    max-width: 62ch;
+    font-size: var(--text-base);
+    line-height: 1.7;
+  }
+
+  .sobre-espaco a,
+  .faq a {
+    color: var(--verde);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .faq {
+    padding-block: var(--space-8);
+  }
+
+  .faq__lista {
+    margin-top: var(--space-5);
+    display: grid;
+    gap: var(--space-4);
+    max-width: 62ch;
+  }
+
+  .faq__pergunta {
+    font-weight: 600;
+    color: var(--verde-escuro);
+  }
+
+  .faq__resposta {
+    margin-top: var(--space-1);
+    font-size: var(--text-base);
+    line-height: 1.7;
   }
 
   .localizacao {

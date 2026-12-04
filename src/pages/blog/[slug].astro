@@ -105,7 +105,8 @@ const blogPostingSchema = {
 ---
 
 <Base
-  title={`${data.titulo} | Blog Opportunità`}
+  title={data.tituloSeo ?? `${data.titulo} | Blog Opportunità`}
+  appendSiteName={!data.tituloSeo}
   description={data.descricao}
   appendSiteName={false}
   ogType="article"
