@@ -55,7 +55,7 @@ O que ajuda quem está começando:
 
 ## Como escolher um curso de pizzaiolo
 
-Antes de se inscrever, observe estes pontos:
+Antes de se inscrever, observe estes pontos. Para comparar preços e duração, veja [quanto custa e quanto dura um curso de pizzaiolo](/blog/quanto-custa-curso-de-pizzaiolo/).
 
 - **Prática real:** aulas em cozinha de verdade, com forno e rotina de pizzaria.
 - **Conteúdo claro:** massa, abertura, montagem, forno e higiene.
