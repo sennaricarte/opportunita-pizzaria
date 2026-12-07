@@ -464,6 +464,54 @@
   margin-top: 0;
 }
 
+/* Tabelas dentro de textos (blog) */
+.prose table {
+  width: 100%;
+  margin-top: var(--space-5);
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid rgb(27 107 58 / 25%);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background-color: var(--branco);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.prose th,
+.prose td {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  background-color: var(--verde);
+  color: var(--branco);
+  font-weight: 600;
+}
+
+.prose td {
+  border-top: 1px solid rgb(27 107 58 / 15%);
+}
+
+.prose tbody tr:nth-child(even) td {
+  background-color: rgb(27 107 58 / 5%);
+}
+
+.prose td:first-child {
+  font-weight: 600;
+  color: var(--verde-escuro);
+}
+
+@media (max-width: 40rem) {
+  .prose th,
+  .prose td {
+    padding: var(--space-2) var(--space-3);
+    overflow-wrap: anywhere;
+  }
+}
+
 .prose a {
   color: var(--verde);
   text-decoration: underline;
