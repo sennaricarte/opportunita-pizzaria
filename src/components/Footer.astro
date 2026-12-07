@@ -79,22 +79,17 @@ const mostrarBlog = postsPublicados.length > 0;
     </p>
 
     <p class="footer__mission">
-      100% do lucro é revertido para o
-      <a href={recomecarUrl} target="_blank" rel="noopener noreferrer" aria-label="Instituto Recomeçar (abre em nova aba)">
-        Instituto Recomeçar
-      </a>, que reintegra egressos do sistema prisional.
+      100% do lucro é revertido para o <a href={recomecarUrl} target="_blank" rel="noopener noreferrer" aria-label="Instituto Recomeçar (abre em nova aba)">Instituto Recomeçar</a>, que reintegra egressos do sistema prisional.
     </p>
     <p class="footer__instituto">
-      Conheça o trabalho de reintegração social promovido pelo instituto parceiro.
+      Conheça o trabalho de reintegração social do instituto parceiro:
       <a
         class="footer__link"
         href={recomecarUrl}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="www.recomecar360.org (abre em nova aba)"
-      >
-        www.recomecar360.org
-      </a>
+      >www.recomecar360.org</a>
     </p>
 
     <p class="footer__links">
@@ -156,6 +151,7 @@ const mostrarBlog = postsPublicados.length > 0;
     font-size: var(--text-sm);
     line-height: 1.7;
     opacity: 0.9;
+    text-wrap: balance;
   }
 
   .footer__mission a {
@@ -228,8 +224,8 @@ const mostrarBlog = postsPublicados.length > 0;
   }
 
   .footer__link {
-    display: inline-block;
-    margin-top: var(--space-2);
+    display: block;
+    margin-top: var(--space-1);
     font-weight: 500;
   }
 
